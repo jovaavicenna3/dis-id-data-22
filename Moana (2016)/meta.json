@@ -1,0 +1,96 @@
+{
+  "title": "Moana (2016)",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Moana (2016).mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "indonesia_cc",
+      "lang": "id",
+      "label": "Indonesia (CC)",
+      "file": "subs/indonesia_cc.vtt",
+      "sourceFile": "internal#s:4 (mov_text)",
+      "cues": 1136,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:3 (mov_text)",
+      "cues": 1434,
+      "default": false
+    },
+    {
+      "id": "japanese",
+      "lang": "ja",
+      "label": "Japanese",
+      "file": "subs/japanese.vtt",
+      "sourceFile": "internal#s:5 (mov_text)",
+      "cues": 1054,
+      "default": false
+    },
+    {
+      "id": "arabic",
+      "lang": "ar",
+      "label": "Arabic",
+      "file": "subs/arabic.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 1230,
+      "default": false
+    },
+    {
+      "id": "arabic_forced",
+      "lang": "ar",
+      "label": "Arabic (Forced)",
+      "file": "subs/arabic_forced.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 1,
+      "default": false
+    },
+    {
+      "id": "arabic_forced_2",
+      "lang": "ar",
+      "label": "Arabic (Forced) #2",
+      "file": "subs/arabic_forced_2.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 1,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt3521164",
+  "createdAt": "2026-12-20T14:01:03Z",
+  "imdbId": "tt3521164",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    },
+    {
+      "id": "audio_ja",
+      "lang": "ja",
+      "label": "Japanese",
+      "default": false,
+      "uri": "audio_ja/index.m3u8"
+    },
+    {
+      "id": "audio_ar",
+      "lang": "ar",
+      "label": "Arabic",
+      "default": false,
+      "uri": "audio_ar/index.m3u8"
+    }
+  ]
+}
